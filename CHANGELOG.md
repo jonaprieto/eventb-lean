@@ -1,5 +1,9 @@
 # Changelog
 
+## 4.0.15 — 2026-12-14
+
+- Ship the standard Apache-2.0 license text so GitHub detects it.
+
 ## 4.0.13 — 2026-09-09
 
 - Refresh dependencies and document the contribution policy and package problem.
